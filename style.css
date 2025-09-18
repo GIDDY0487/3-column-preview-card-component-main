@@ -1,0 +1,218 @@
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.parent-container{
+    display: grid;
+    grid-template-areas: 'containerA' 'containerB' 'containerC';
+    grid-template-columns: 1fr 1fr 1fr;
+    place-items: center;
+    width: 75%;
+    height: 25%;
+}
+
+.containerA{
+    display: grid;
+    grid-template-areas: 'image-container'
+                        'details-container'
+                        'button-container';
+    column-gap: 1fr;
+    grid-area: 'containerA';
+    background-color: hsl(31, 77%, 52%);
+    height: 200%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 1rem 0rem 0rem 1rem;
+    padding: 0rem 2rem;
+}
+
+.containerB{
+    display: grid;
+    grid-template-areas: 'image-container'
+                        'details-container'
+                        'button-container';
+    column-gap: 1fr;
+    grid-area: 'containerB';
+    background-color: hsl(184, 100%, 22%);
+    height: 200%;
+    justify-content: center;
+    align-items: center;
+    padding: 0rem 2rem;
+}
+
+.containerC{
+    display: grid;
+    grid-template-areas: 'image-container'
+                        'details-container'
+                        'button-container';
+    column-gap: 1fr;
+    grid-area: 'containerC';
+    background-color: hsl(179, 100%, 13%);
+    height: 200%;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0rem 1rem 1rem 0rem;
+    padding: 0rem 2rem;
+}
+
+.image-container{
+    grid-template-areas: 'image-container';
+}
+
+.details-container{
+    display: grid;
+    grid-template-areas: 'h1'
+                        'p';
+    row-gap: 3rem;
+}
+
+.details-container>h1{
+    grid-area: 'h1';
+    font-size: 2rem;
+    color: hsl(0, 0%, 95%);
+    font-family: "Big Shoulders", sans-serif;
+    font-size: 3rem;
+    font-weight: 700;
+}
+
+.details-container>p{
+    grid-area: 'p';
+    color: hsla(0, 0%, 100%, 0.75);
+    font-family: Lexend Deca;
+    font-size: .9rem;
+    font-weight: 400;
+}
+
+.button-container{
+    grid-template-areas: 'button-container';
+    background-color: hsl(0, 0%, 95%);
+    padding: .5rem 1rem;
+    border-radius: 1.5rem;
+    text-align: center;
+    color: hsl(31, 77%, 52%);
+    font-family: Lexend Deca;
+    text-transform: capitalize;
+    width: 50%;
+}
+
+.containerA>.button-container{
+    color: hsl(31, 77%, 52%);
+}
+
+.containerB>.button-container{
+    color: hsl(184, 100%, 22%);
+}
+
+.containerC>.button-container{
+    color: hsl(179, 100%, 13%);
+}
+
+@media screen and (min-width: 0px) and (max-width: 786px) {
+    *{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 100vw;
+}
+
+.parent-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 75%;
+    height: 75%;
+    /* height: 8rem; */
+}
+
+.containerA{
+    display: grid;
+    row-gap: 1rem;
+    background-color: hsl(31, 77%, 52%);
+    border-radius: .5rem .5rem 0rem 0rem;
+    padding: 1rem;
+}
+
+.containerB{
+    display: grid;
+    row-gap: 1rem;
+    background-color: hsl(184, 100%, 22%);
+    padding: 1rem;
+}
+
+.containerC{
+    display: grid;
+    row-gap: 1rem;
+    background-color: hsl(179, 100%, 13%);
+    border-radius: 0rem 0rem .5rem .5rem;
+    padding: 1rem;
+}
+
+.image-container{
+    justify-content: start;
+}
+
+.details-container{
+    display: grid;
+    grid-template-areas: 'h1'
+                        'p';
+    row-gap: 1rem;
+    justify-content: start;
+}
+
+.details-container>h1{
+    grid-area: 'h1';
+    color: hsl(0, 0%, 95%);
+    font-family: "Big Shoulders", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.details-container>p{
+    grid-area: 'p';
+    color: hsla(0, 0%, 100%, 0.75);
+    font-family: Lexend Deca;
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+.button-container{
+    justify-content: start;
+    background-color: hsl(0, 0%, 95%);
+    padding: .5rem 1rem;
+    border-radius: 1.5rem;
+    text-align: center;
+    color: hsl(31, 77%, 52%);
+    font-family: Lexend Deca;
+    text-transform: capitalize;
+    width: 50%;
+}
+
+.containerA>.button-container{
+    color: hsl(31, 77%, 52%);
+}
+
+.containerB>.button-container{
+    color: hsl(184, 100%, 22%);
+}
+
+.containerC>.button-container{
+    color: hsl(179, 100%, 13%);
+}
+}
